@@ -1,0 +1,1 @@
+![Kopcowanie](https://github.com/wesolowskidawid/algorithms/assets/144620020/0041a29d-92b6-4489-ba2a-fe8f3a6fdae4)
