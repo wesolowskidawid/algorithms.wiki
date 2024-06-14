@@ -1,3 +1,5 @@
+### Bardzo dobre materiały na YouTube od twórcy MichaelSambol
+
 # Minimalne drzewo rozpinające algorytmem Kruskala:
 https://www.youtube.com/watch?v=71UQH7Pr9kU&ab_channel=MichaelSambol
 # Minimalne drzewo rozpinające algorytmem Prim-Dijkstry:
