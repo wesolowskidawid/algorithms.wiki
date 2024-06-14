@@ -2,7 +2,7 @@
 
 ![minimax](https://github.com/wesolowskidawid/algorithms/assets/123513502/64486821-d6d2-414c-8c54-4510689b0dfe)
 
-!!! *Od góry zawsze gracz maksymalizujący*
+!!! **Od góry zawsze gracz maksymalizujący**
 
 - **Gracz maksymalizujący**: Wybiera ruch, który maksymalizuje wartość.
 - **Gracz minimalizujący**: Wybiera ruch, który minimalizuje wartość.
