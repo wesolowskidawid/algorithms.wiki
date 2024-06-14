@@ -1,5 +1,5 @@
 # Algorytmy
 1. [Quicksort](https://github.com/wesolowskidawid/algorithms/wiki/Quicksort)
 2. [Cykl Eulera](https://github.com/wesolowskidawid/algorithms/wiki/Cykl-Eulera)
-3. [Drzewa BST]https://github.com/wesolowskidawid/algorithms/wiki/BST-Trees
-4. [Kopce]https://github.com/wesolowskidawid/algorithms/wiki/Heaps
+3. [Drzewa BST](https://github.com/wesolowskidawid/algorithms/wiki/BST-Trees)
+4. [Kopce](https://github.com/wesolowskidawid/algorithms/wiki/Heaps)
