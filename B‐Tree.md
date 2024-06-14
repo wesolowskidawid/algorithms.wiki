@@ -3,8 +3,6 @@
 - \( T \) (tzw. stopień drzewa) jest równy 4,
 - \( h \) (wysokość drzewa) jest również równy 4.
 
-Oto odpowiedzi na Twoje pytania:
-
 1. **Maksymalna liczba kluczy** w węźle:
    Maksymalna liczba kluczy w węźle B-drzewa jest równa \( 2T - 1 \). W tym przypadku \( T = 4 \), więc:
    Maksymalna liczba kluczy w węźle B-drzewa wynosi 7.
