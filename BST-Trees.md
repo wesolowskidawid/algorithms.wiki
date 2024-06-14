@@ -1,4 +1,4 @@
-Oczywiście! Przedstawię przykład prostego drzewa BST i pokażę, jak wyglądają następnik i poprzednik dla konkretnego węzła. Rozważmy następujące drzewo BST:
+Rozważmy następujące drzewo BST:
 
 ```
         8
