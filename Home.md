@@ -3,4 +3,4 @@
 2. [Cykl Eulera](https://github.com/wesolowskidawid/algorithms/wiki/Cykl-Eulera)
 3. [Drzewa BST](https://github.com/wesolowskidawid/algorithms/wiki/BST-Trees)
 4. [Kopce](https://github.com/wesolowskidawid/algorithms/wiki/Heaps)
-5. [B-Drzewa](https://github.com/wesolowskidawid/algorithms/wiki/B-Tree)
+5. [B-Drzewa](https://github.com/wesolowskidawid/algorithms/wiki/B%E2%80%90Tree)
