@@ -1,5 +1,3 @@
-Aby zaimplementować algorytm Dijkstry w Pythonie i wizualizować jego działanie w konsoli, najpierw omówimy teorię algorytmu, a następnie przejdziemy do kodu.
-
 ### Algorytm Dijkstry
 
 Algorytm Dijkstry służy do znajdowania najkrótszych ścieżek w grafie z wagami nieujemnymi, zaczynając od danego wierzchołka (źródła). Działa w następujący sposób:
