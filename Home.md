@@ -8,4 +8,4 @@
 7. [Algorytm Dijkstry](https://github.com/wesolowskidawid/algorithms/wiki/Dijkstra's-Algorithm)
 8. [Kopce dwumianowe](https://github.com/wesolowskidawid/algorithms/wiki/Binomial-Heap)
 9. [Minimax](https://github.com/wesolowskidawid/algorithms/wiki/Minimax)
-10*. [Reszta zagadnień (TO DO)](https://github.com/wesolowskidawid/algorithms/wiki/Reszta-zagadnień-(TO-DO))
+10. [Reszta zagadnień (TO DO)](https://github.com/wesolowskidawid/algorithms/wiki/Reszta-zagadnień-(TO-DO))
