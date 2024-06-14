@@ -17,3 +17,27 @@ Następnie kolej minimalizacji, więc w $S_2$, $S_3$ i $S_4$ wpisujemy najmniejs
 Na końcu najwyższy punkt ($S_1$) to maksymalna wartość tych poniżej - kolej gracza maksymalizującego.
 
 **Zaznaczając ścieżkę, wybieramy najlepsze ruchy dla gracza maksymalizującego.**
+
+## Pseudokod
+```
+function minimax(position, depth, maximizingPlayer)
+
+	if depth == 0 or game over in position
+		return static evaluation of position
+
+	if maximizingPlayer
+		maxEval = -infinity
+		for each child of position
+			eval = minimax(child, depth - 1, false)
+			maxEval = max(maxEval, eval)
+		return maxEval
+
+	else
+		minEval = +infinity
+		for each child of position
+			eval = minimax(child, depth - 1, true)
+			minEval = min(minEval, eval)
+		return minEval
+
+minimax(currentPosition, 3, true)
+```
