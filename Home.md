@@ -6,4 +6,4 @@
 5. [B-Drzewa](https://github.com/wesolowskidawid/algorithms/wiki/B%E2%80%90Tree)
 6. [Kodowanie Huffmana](https://github.com/wesolowskidawid/algorithms/wiki/Kodowanie-Huffmana)
 6. [Algorytm Dijkstry](https://github.com/wesolowskidawid/algorithms/wiki/Dijkstra's-Algorithm)
-7. [Algorytm Dijkstry](https://github.com/wesolowskidawid/algorithms/wiki/Binomial-Heap)
+7. [Kopce dwumianowe](https://github.com/wesolowskidawid/algorithms/wiki/Binomial-Heap)
