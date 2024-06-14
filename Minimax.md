@@ -41,3 +41,14 @@ function minimax(position, depth, maximizingPlayer)
 
 minimax(currentPosition, 3, true)
 ```
+
+# Alfa-beta-obcięcie
+Skraca liczbę przeglądanych węzłów przy algorytmie Minimax.
+
+![image](https://github.com/wesolowskidawid/algorithms/assets/123513502/a82cdf73-8b49-4425-be6b-daa20890cabe)
+
+Rozpoczynamy przeglądanie drzewa z wartościami alpha ustawionymi na negatywną nieskończoność (najniższa możliwa wartość) i beta ustawionymi na pozytywną nieskończoność (najwyższa możliwa wartość).
+
+Alfa dla gracza maksymalizującego i beta dla gracza minimalizującego.
+
+Dla każdego węzła, algorytm najpierw sprawdza, czy bieżąca wartość węzła jest lepsza niż obecna alpha dla gracza maksymalizującego lub gorsza niż beta dla gracza minimalizującego. Jeśli tak, aktualizuje odpowiednio wartości alpha lub beta. Jeśli podczas przeglądania wartość alpha stanie się większa lub równa wartości beta (alpha >= beta), algorytm odcina resztę gałęzi, ponieważ dalsze przeglądanie nie przyniesie lepszego wyniku.
