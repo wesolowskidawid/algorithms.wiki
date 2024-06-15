@@ -15,4 +15,4 @@ Złożoność operacji dodawania, usuwania elementu oraz łączenia (union) w ko
 ![insertdwumian](https://github.com/wesolowskidawid/algorithms/assets/144620020/321f335a-f69b-4e9c-aede-42db6aba353f)
 
 ## Usuwanie elementu:
-![usuwaniebinomial heap](https://github.com/wesolowskidawid/algorithms/assets/144620020/da04610e-c935-480c-8202-0aa0ac01adb4)
+![binominal](https://github.com/wesolowskidawid/algorithms/assets/144620020/d3fdc923-89d0-4319-a8eb-9f7541304ccd)
