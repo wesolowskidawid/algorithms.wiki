@@ -69,8 +69,9 @@ Największy element w drzewie BST znajduje się w skrajnie prawym węźle drzewa
 
 - **Najmniejszy element:** Najmniejszym elementem w tym drzewie jest węzeł 1.
 - **Największy element:** Największym elementem w tym drzewie jest węzeł 14.
-##Poprzednik i następnik:##
-![nastepnik-poprzednik](https://github.com/wesolowskidawid/algorithms/assets/144620020/945e14bc-a1be-4727-9f21-79b71f458eba)
-
 
 ![BST dodawanie-usuwanie](https://github.com/wesolowskidawid/algorithms/assets/144620020/075a6da7-0f0e-4a97-a56a-105b0ec9ca06)
+
+### Poprzednik i następnik: ###
+![nastepnik-poprzednik](https://github.com/wesolowskidawid/algorithms/assets/144620020/945e14bc-a1be-4727-9f21-79b71f458eba)
+
