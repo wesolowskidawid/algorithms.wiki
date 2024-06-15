@@ -1,3 +1,7 @@
+### B-Drzewa
+
+Link: [B-Drzewa](https://github.com/wesolowskidawid/algorithms/blob/main/b-tree.py)
+
 ## Dla B-drzewa o parametrach T=4 i h=4, gdzie:
 
 - \( T \) (tzw. stopień drzewa) jest równy 4,
