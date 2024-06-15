@@ -16,7 +16,7 @@ Link: [B-Drzewa](https://github.com/wesolowskidawid/algorithms/blob/main/b-tree.
    Minimalna liczba kluczy w węźle B-drzewa wynosi 3.
 
 3. **Maksymalna liczba węzłów**:
-   Maksymalna liczba węzłów B-drzewa wynosi \( 2T \). Dla \( T = 4 \):
+   Maksymalna liczba węzłów B-drzewa wynosi \( Σ(0...4) z (2T)^4 \). Dla \( T = 4 \):
    Maksymalna liczba węzłów B-drzewa wynosi 8.
 
 4. **Minimalna liczba węzłów**:
