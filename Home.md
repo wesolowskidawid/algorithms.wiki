@@ -3,7 +3,7 @@
 2. [Cykl Eulera](https://github.com/wesolowskidawid/algorithms/wiki/Cykl-Eulera)
 3. [Drzewa BST](https://github.com/wesolowskidawid/algorithms/wiki/BST-Trees)
 4. [Kopce](https://github.com/wesolowskidawid/algorithms/wiki/Heaps)
-5. [B-Drzewa](https://github.com/wesolowskidawid/algorithms/wiki/B-Tree)
+5. [B-Drzewa](https://github.com/wesolowskidawid/algorithms/wiki/B%E2%80%90Tree)
 6. [Kodowanie Huffmana](https://github.com/wesolowskidawid/algorithms/wiki/Kodowanie-Huffmana)
 7. [Algorytm Dijkstry](https://github.com/wesolowskidawid/algorithms/wiki/Dijkstra's-Algorithm)
 8. [Kopce dwumianowe](https://github.com/wesolowskidawid/algorithms/wiki/Binomial-Heap)
