@@ -1,6 +1,6 @@
 ### Algorytm Dijkstry
 
-Link: [Algorytm Dijkstry](https://github.com/m-sadkowski/Algorithms-and-Data-Structures-Repo/blob/main/dijkstra.py)
+Link: [Algorytm Dijkstry](https://github.com/wesolowskidawid/algorithms/blob/main/dijkstra.py)
 
 Algorytm Dijkstry służy do znajdowania najkrótszych ścieżek w grafie z wagami nieujemnymi, zaczynając od danego wierzchołka (źródła). Działa w następujący sposób:
 
