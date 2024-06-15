@@ -11,4 +11,5 @@
 10. [Minimalne drzewo spinające - Kruskal](https://github.com/wesolowskidawid/algorithms/wiki/Minimalne-drzewo-spinaj%C4%85ce-%E2%80%90-Kruskal)
 11. [Minimalne drzewo spinające ‐ Prim‐Dijkstra](https://github.com/wesolowskidawid/algorithms/wiki/Minimalne-drzewo-spinaj%C4%85ce-%E2%80%90-Prim%E2%80%90Dijkstra)
 12. [Tablice Hashujące](https://github.com/wesolowskidawid/algorithms/wiki/Tablice-Hashuj%C4%85ce)
-13. [Reszta zagadnień (TO DO)](https://github.com/wesolowskidawid/algorithms/wiki/Reszta-zagadnień-(TO-DO))
+13. ONP
+14. [Reszta zagadnień (TO DO)](https://github.com/wesolowskidawid/algorithms/wiki/Reszta-zagadnień-(TO-DO))
