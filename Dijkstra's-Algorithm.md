@@ -1,5 +1,7 @@
 ### Algorytm Dijkstry
 
+Link:[Algorytm Dijkstry](https://github.com/m-sadkowski/Algorithms-and-Data-Structures-Repo/blob/main/dijkstra.py)
+
 Algorytm Dijkstry służy do znajdowania najkrótszych ścieżek w grafie z wagami nieujemnymi, zaczynając od danego wierzchołka (źródła). Działa w następujący sposób:
 
 1. **Inicjalizacja**: Ustalamy początkowy wierzchołek źródłowy oraz tablicę `dist`, gdzie `dist[v]` oznacza najkrótszą znaną odległość od wierzchołka źródłowego do wierzchołka `v`. Początkowo wszystkie `dist[v]` ustawiamy na nieskończoność, a `dist[źródło]` na 0.
