@@ -1,6 +1,6 @@
 ### Drzewa BST
 
-Link: [Drzewa BST](https://github.com/m-sadkowski/Algorithms-and-Data-Structures-Repo/blob/main/bst-tree.py)
+Link: [Drzewa BST](https://github.com/wesolowskidawid/algorithms/blob/main/bst-tree.py)
 
 Rozważmy następujące drzewo BST:
 
