@@ -19,3 +19,6 @@ Złożoność czasowa algorytmu Dijkstry w tej implementacji wynosi `O((V + E) l
 
 Implementacja ta działa dla grafów nieskierowanych z wagami nieujemnymi. W przypadku grafów skierowanych, konieczna jest modyfikacja linii odpowiedzialnej za dodanie krawędzi (`self.adjacency_list[u].append((v, weight))`) oraz brak dodawania krawędzi w drugą stronę.
 
+### Przykład działania algorytmu:
+![dijkstra](https://github.com/wesolowskidawid/algorithms/assets/144620020/f8e327bb-3980-48bc-b868-27483b00a333)
+
